@@ -1,0 +1,6 @@
+.DS_Store
+.env
+.env.*
+
+# Werkbestanden van het agent-team per run. Alleen lokaal.
+/.team/
