@@ -32,13 +32,15 @@ De planner schrijft per bouwplan op wat er beter moet dan in wine, en de reviewe
 
 De keuze van talen, frameworks en architectuur is nog open. Die valt in de eerste run van het team (playbook `fundament`, stap 1), met Aidans akkoord.
 
-## Dit is een privéproject
+## Eigendom en accounts
 
-Dit project is van Aidan persoonlijk. Het heeft niets te maken met een werkgever of een klant van een werkgever.
+Dit project is van Aidan en is tegelijk onderzoek voor zijn werk: hoe een agent-team een app bouwt.
 
-- Gebruik geen accounts, e-mailadressen, organisaties, repositories of gegevens van een werkgever. Dat geldt ook voor Jira, Confluence, gedeelde schijven en interne vaardigheden of sjablonen.
+- Claude Code, ook in de cloud, draait op Aidans werkaccount bij Claude. Dat is toegestaan.
+- De code staat op Aidans persoonlijke GitHub-account (`aidanvanlatestein-jpg`), en AWS draait op zijn eigen account (zie hieronder).
+- Gebruik geen andere voorzieningen of gegevens van de werkgever of van klanten, zoals Jira, Confluence, gedeelde schijven of interne vaardigheden en sjablonen, tenzij Aidan dat per geval zegt.
 - De git-identiteit is alleen voor deze repository ingesteld, met een noreply-adres. Stel geen identiteit in voor de hele machine.
-- De repository staat nog niet op GitHub. Aidan maakt hem aan en kiest of hij openbaar of privé wordt. Ga ervan uit dat alles wat je vastlegt openbaar kan worden.
+- De repository is openbaar. Alles wat je vastlegt, is voor iedereen zichtbaar en blijft in de geschiedenis staan.
 - AWS: nog niet besloten of wine-next een eigen account krijgt of het account van wine deelt. In het gedeelde account raak je alleen onderdelen aan met het voorvoegsel `WijnclubNext-` of `wijnclub-next-`, en nooit iets van wine (`Wijnclub-`), de CDK-bootstrap of de OIDC-koppelingen van andere projecten.
 - De beveiligingsregels die op deze machine gelden, blijven van kracht. Dit project gebruikt de beheerde diensten van AWS: Cognito voor inloggen en Secrets Manager voor sleutels.
 
