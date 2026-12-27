@@ -50,7 +50,7 @@ Dit project is van Aidan persoonlijk. Het heeft niets te maken met een werkgever
 
 ## Werken in dit project
 
-Het werk loopt via het agent-team: de plugin `wijn-agent-team` (in `../wijn-agent-team`). Typ `/team <opdracht>`. De instellingen per project staan in `.claude/team/project.md`, de lessen van het team in `.claude/team/MEMORY.md`, de werkbestanden per run in `.team/` (buiten git).
+Het werk loopt via het agent-team: de plugin `wijn-agent-team` uit de repository [software-factory](https://github.com/aidanvanlatestein-jpg/software-factory), naast dit project gekloond als `../software-factory`. Typ `/team <opdracht>`. De instellingen per project staan in `.claude/team/project.md`, de lessen van het team in `.claude/team/MEMORY.md`, de werkbestanden per run in `.team/` (buiten git).
 
 - Draai de controles uit `.claude/team/project.md` voordat je zegt dat iets werkt.
 - Rol niet uit zonder een uitdrukkelijk ja van Aidan. Noem eerst het actieve AWS-account en de omgeving. Deny-regels en de hooks van de plugin blokkeren `cdk deploy`, `cdk bootstrap` en `cdk destroy`; Aidan draait ze zelf.
