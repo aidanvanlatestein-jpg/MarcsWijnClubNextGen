@@ -28,7 +28,6 @@ jobs:
     permissions:
       contents: read
       pull-requests: write
-      id-token: write
     strategy:
       fail-fast: false
       matrix:
@@ -57,6 +56,8 @@ jobs:
         with:
           claude_code_oauth_token: ${{ secrets.CLAUDE_CODE_OAUTH_TOKEN }}
           # of: anthropic_api_key: ${{ secrets.ANTHROPIC_API_KEY }}
+          # Het eigen token van GitHub, zodat de Claude GitHub App niet nodig is.
+          github_token: ${{ github.token }}
           prompt: |
             Je bent de agent `${{ matrix.agent }}` van het agent-team.
             Volg de instructies in .factory/plugins/wijn-agent-team/agents/${{ matrix.agent }}.md.
