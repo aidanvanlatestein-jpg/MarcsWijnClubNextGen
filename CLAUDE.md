@@ -56,7 +56,7 @@ Het werk loopt via het agent-team: de plugin `wijn-agent-team` uit de repository
 
 - Draai de controles uit `.claude/team/project.md` voordat je zegt dat iets werkt.
 - Rol niet uit zonder een uitdrukkelijk ja van Aidan. Noem eerst het actieve AWS-account en de omgeving. Deny-regels en de hooks van de plugin blokkeren `cdk deploy`, `cdk bootstrap` en `cdk destroy`; Aidan draait ze zelf.
-- Eén onderwerp per PR, op een eigen branch. Push nooit rechtstreeks naar `main` en nooit met `--force`. Commit en push alleen een afgerond onderwerp (controles groen, review PASS), of als Aidan erom vraagt. Controleer voor elke commit dat er geen geheimen of gegevens van leden in staan.
+- Eén onderwerp per PR, op een eigen branch. Push nooit rechtstreeks naar `main` en nooit met `--force`. Commit en push alleen een afgerond onderwerp (controles groen, review PASS), of als Aidan erom vraagt. In GitHub Actions mag het team een tussenstand naar zijn eigen branch pushen als het op een antwoord van Aidan wacht; een PR komt pas als het onderwerp af is. Controleer voor elke commit dat er geen geheimen of gegevens van leden in staan.
 - Productie gaat alleen via een tag `v*` met goedkeuring van Aidan; maak die tag nooit zelf.
 - Stel een vraag aan Aidan, of een keuze die hij moet maken, met het vragenvenster (`AskUserQuestion`) en keuzes om aan te klikken, niet in lopende tekst.
 - `.mcp.json` heeft alleen `aws-docs`: de documentatie van AWS, zonder inloggegevens. Voeg geen MCP-server met AWS-inloggegevens toe zonder een uitdrukkelijk ja van Aidan; een met toegang tot productie komt er nooit. Zet geen persoonsgegevens, geheimen of gegevens van leden in zoekvragen.
